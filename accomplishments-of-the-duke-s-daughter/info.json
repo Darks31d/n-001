@@ -1,0 +1,338 @@
+{
+  "title": "Accomplishments of the Duke's Daughter",
+  "slug": "accomplishments-of-the-duke-s-daughter",
+  "type": "novel",
+  "cover": "cover.avif",
+  "chapters": [
+    {
+      "number": "1",
+      "volume": 1,
+      "title": "Volume 1 - Part 1",
+      "file": "chapters/v01-ch001.html"
+    },
+    {
+      "number": "2",
+      "volume": 1,
+      "title": "Volume 1 - Part 2",
+      "file": "chapters/v01-ch002.html"
+    },
+    {
+      "number": "3",
+      "volume": 1,
+      "title": "Volume 1 - Part 3",
+      "file": "chapters/v01-ch003.html"
+    },
+    {
+      "number": "4",
+      "volume": 1,
+      "title": "Volume 1 - Part 4",
+      "file": "chapters/v01-ch004.html"
+    },
+    {
+      "number": "5",
+      "volume": 1,
+      "title": "Volume 1 - Part 5",
+      "file": "chapters/v01-ch005.html"
+    },
+    {
+      "number": "6",
+      "volume": 1,
+      "title": "Volume 1 - Part 6",
+      "file": "chapters/v01-ch006.html"
+    },
+    {
+      "number": "7",
+      "volume": 2,
+      "title": "Volume 2 - Part 7",
+      "file": "chapters/v02-ch007.html"
+    },
+    {
+      "number": "8",
+      "volume": 2,
+      "title": "Volume 2 - Part 8",
+      "file": "chapters/v02-ch008.html"
+    },
+    {
+      "number": "9",
+      "volume": 2,
+      "title": "Volume 2 - Part 9",
+      "file": "chapters/v02-ch009.html"
+    },
+    {
+      "number": "10",
+      "volume": 2,
+      "title": "Volume 2 - Part 10",
+      "file": "chapters/v02-ch010.html"
+    },
+    {
+      "number": "11",
+      "volume": 2,
+      "title": "Volume 2 - Part 11",
+      "file": "chapters/v02-ch011.html"
+    },
+    {
+      "number": "12",
+      "volume": 2,
+      "title": "Volume 2 - Part 12",
+      "file": "chapters/v02-ch012.html"
+    },
+    {
+      "number": "13",
+      "volume": 3,
+      "title": "Table of Contents",
+      "file": "chapters/v03-ch013.html"
+    },
+    {
+      "number": "14",
+      "volume": 3,
+      "title": "Volume 3 - Part 14",
+      "file": "chapters/v03-ch014.html"
+    },
+    {
+      "number": "15",
+      "volume": 3,
+      "title": "Volume 3 - Part 15",
+      "file": "chapters/v03-ch015.html"
+    },
+    {
+      "number": "16",
+      "volume": 3,
+      "title": "Volume 3 - Part 16",
+      "file": "chapters/v03-ch016.html"
+    },
+    {
+      "number": "17",
+      "volume": 3,
+      "title": "Volume 3 - Part 17",
+      "file": "chapters/v03-ch017.html"
+    },
+    {
+      "number": "18",
+      "volume": 3,
+      "title": "Volume 3 - Part 18",
+      "file": "chapters/v03-ch018.html"
+    },
+    {
+      "number": "19",
+      "volume": 3,
+      "title": "Volume 3 - Part 19",
+      "file": "chapters/v03-ch019.html"
+    },
+    {
+      "number": "20",
+      "volume": 3,
+      "title": "Volume 3 - Part 20",
+      "file": "chapters/v03-ch020.html"
+    },
+    {
+      "number": "21",
+      "volume": 3,
+      "title": "Volume 3 - Part 21",
+      "file": "chapters/v03-ch021.html"
+    },
+    {
+      "number": "22",
+      "volume": 4,
+      "title": "Volume 4 - Part 22",
+      "file": "chapters/v04-ch022.html"
+    },
+    {
+      "number": "23",
+      "volume": 4,
+      "title": "Volume 4 - Part 23",
+      "file": "chapters/v04-ch023.html"
+    },
+    {
+      "number": "24",
+      "volume": 4,
+      "title": "Volume 4 - Part 24",
+      "file": "chapters/v04-ch024.html"
+    },
+    {
+      "number": "25",
+      "volume": 4,
+      "title": "Volume 4 - Part 25",
+      "file": "chapters/v04-ch025.html"
+    },
+    {
+      "number": "26",
+      "volume": 4,
+      "title": "Volume 4 - Part 26",
+      "file": "chapters/v04-ch026.html"
+    },
+    {
+      "number": "27",
+      "volume": 5,
+      "title": "Table of Contents",
+      "file": "chapters/v05-ch027.html"
+    },
+    {
+      "number": "28",
+      "volume": 5,
+      "title": "Volume 5 - Part 28",
+      "file": "chapters/v05-ch028.html"
+    },
+    {
+      "number": "29",
+      "volume": 5,
+      "title": "Volume 5 - Part 29",
+      "file": "chapters/v05-ch029.html"
+    },
+    {
+      "number": "30",
+      "volume": 5,
+      "title": "Volume 5 - Part 30",
+      "file": "chapters/v05-ch030.html"
+    },
+    {
+      "number": "31",
+      "volume": 5,
+      "title": "Volume 5 - Part 31",
+      "file": "chapters/v05-ch031.html"
+    },
+    {
+      "number": "32",
+      "volume": 5,
+      "title": "Volume 5 - Part 32",
+      "file": "chapters/v05-ch032.html"
+    },
+    {
+      "number": "33",
+      "volume": 5,
+      "title": "Volume 5 - Part 33",
+      "file": "chapters/v05-ch033.html"
+    },
+    {
+      "number": "34",
+      "volume": 5,
+      "title": "Volume 5 - Part 34",
+      "file": "chapters/v05-ch034.html"
+    },
+    {
+      "number": "35",
+      "volume": 6,
+      "title": "Volume 6 - Part 35",
+      "file": "chapters/v06-ch035.html"
+    },
+    {
+      "number": "36",
+      "volume": 6,
+      "title": "Volume 6 - Part 36",
+      "file": "chapters/v06-ch036.html"
+    },
+    {
+      "number": "37",
+      "volume": 6,
+      "title": "Volume 6 - Part 37",
+      "file": "chapters/v06-ch037.html"
+    },
+    {
+      "number": "38",
+      "volume": 6,
+      "title": "Volume 6 - Part 38",
+      "file": "chapters/v06-ch038.html"
+    },
+    {
+      "number": "39",
+      "volume": 6,
+      "title": "Volume 6 - Part 39",
+      "file": "chapters/v06-ch039.html"
+    },
+    {
+      "number": "40",
+      "volume": 6,
+      "title": "Volume 6 - Part 40",
+      "file": "chapters/v06-ch040.html"
+    },
+    {
+      "number": "41",
+      "volume": 6,
+      "title": "Volume 6 - Part 41",
+      "file": "chapters/v06-ch041.html"
+    },
+    {
+      "number": "42",
+      "volume": 7,
+      "title": "Volume 7 - Part 42",
+      "file": "chapters/v07-ch042.html"
+    },
+    {
+      "number": "43",
+      "volume": 7,
+      "title": "Volume 7 - Part 43",
+      "file": "chapters/v07-ch043.html"
+    },
+    {
+      "number": "44",
+      "volume": 7,
+      "title": "Volume 7 - Part 44",
+      "file": "chapters/v07-ch044.html"
+    },
+    {
+      "number": "45",
+      "volume": 7,
+      "title": "Volume 7 - Part 45",
+      "file": "chapters/v07-ch045.html"
+    },
+    {
+      "number": "46",
+      "volume": 7,
+      "title": "Volume 7 - Part 46",
+      "file": "chapters/v07-ch046.html"
+    },
+    {
+      "number": "47",
+      "volume": 7,
+      "title": "Volume 7 - Part 47",
+      "file": "chapters/v07-ch047.html"
+    },
+    {
+      "number": "48",
+      "volume": 7,
+      "title": "Volume 7 - Part 48",
+      "file": "chapters/v07-ch048.html"
+    },
+    {
+      "number": "49",
+      "volume": 8,
+      "title": "Volume 8 - Part 49",
+      "file": "chapters/v08-ch049.html"
+    },
+    {
+      "number": "50",
+      "volume": 8,
+      "title": "Volume 8 - Part 50",
+      "file": "chapters/v08-ch050.html"
+    },
+    {
+      "number": "51",
+      "volume": 8,
+      "title": "Volume 8 - Part 51",
+      "file": "chapters/v08-ch051.html"
+    },
+    {
+      "number": "52",
+      "volume": 8,
+      "title": "Volume 8 - Part 52",
+      "file": "chapters/v08-ch052.html"
+    },
+    {
+      "number": "53",
+      "volume": 8,
+      "title": "Volume 8 - Part 53",
+      "file": "chapters/v08-ch053.html"
+    },
+    {
+      "number": "54",
+      "volume": 8,
+      "title": "Volume 8 - Part 54",
+      "file": "chapters/v08-ch054.html"
+    },
+    {
+      "number": "55",
+      "volume": 8,
+      "title": "Volume 8 - Part 55",
+      "file": "chapters/v08-ch055.html"
+    }
+  ]
+}
