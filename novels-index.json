@@ -1,17 +1,14 @@
 [
   {
-    "title": "Accomplishments of the Duke's Daughter",
-    "slug": "accomplishments-of-the-duke-s-daughter",
-    "chapters": 55
-  },
-  {
     "title": "Return of the Mount Hua Sect",
     "slug": "return-of-the-mount-hua-sect",
-    "chapters": 654
+    "volumes": 1,
+    "chapters": 655
   },
   {
     "title": "Trash of the Count\u2019s Family",
     "slug": "trash-of-the-count-s-family",
-    "chapters": 801
+    "volumes": 1,
+    "chapters": 802
   }
 ]
